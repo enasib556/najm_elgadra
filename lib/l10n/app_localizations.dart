@@ -3173,8 +3173,8 @@ abstract class AppLocalizations {
   /// No description provided for @addAnotherPhoto.
   ///
   /// In ar, this message translates to:
-  /// **'إضافة صورة أخرى ({count}/{max})'**
-  String addAnotherPhoto(int count, int max);
+  /// **'إضافة صورة أخرى (اختياري)'**
+  String get addAnotherPhoto;
 
   /// No description provided for @rentalPending.
   ///

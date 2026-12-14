@@ -1703,9 +1703,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get safetyWarnings => 'Notes from the store:';
 
   @override
-  String addAnotherPhoto(int count, int max) {
-    return 'Add another photo ($count/$max)';
-  }
+  String get addAnotherPhoto => 'Add another photo (optional)';
 
   @override
   String get rentalPending => 'Appointment awaiting approval';

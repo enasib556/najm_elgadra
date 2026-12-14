@@ -9,7 +9,7 @@ import 'package:hr/core/theming/app_color.dart';
 import 'package:hr/core/widgets/form/attach_box.dart';
 import 'package:hr/core/widgets/form/option_sheet.dart';
 
-/// Attach box for several photos (camera or gallery), each with a remove ×.
+/// Attach box for one or more photos (up to [max], none required), each with a remove ×.
 class AttachField extends StatelessWidget {
   static const max = 5;
 
@@ -51,7 +51,7 @@ class AttachField extends StatelessWidget {
           ),
         if (files.length < max)
           AttachBox(
-            label: files.isEmpty ? label : l.addAnotherPhoto(files.length, max),
+            label: files.isEmpty ? label : l.addAnotherPhoto,
             highlight: highlight && files.isEmpty,
             onTap: () => _pick(context),
           ),

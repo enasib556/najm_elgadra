@@ -1697,9 +1697,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get safetyWarnings => 'تنبيهات من المستودع:';
 
   @override
-  String addAnotherPhoto(int count, int max) {
-    return 'إضافة صورة أخرى ($count/$max)';
-  }
+  String get addAnotherPhoto => 'إضافة صورة أخرى (اختياري)';
 
   @override
   String get rentalPending => 'بانتظار اعتماد التعيين';
