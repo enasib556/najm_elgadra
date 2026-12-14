@@ -1,4 +1,4 @@
-package com.example.hr
+package com.najmelgadra.h
 
 import io.flutter.embedding.android.FlutterActivity
 
