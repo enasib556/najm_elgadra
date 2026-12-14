@@ -1,0 +1,1042 @@
+{
+  "@@locale": "ar",
+  "appTitle": "Najm Elgadra",
+  "back": "رجوع",
+  "inboxTitle": "الرسائل والتعاميم",
+  "circularPrefix": "تعميم:",
+  "splashBrand": "NAJM",
+  "splashCompany": "نجم الغدراء للمقاولات",
+  "loginWelcome": "أهلًا بك في\nتطبيق حضوري",
+  "loginSubtitle": "سجّل حضورك وانصرافك من موقع العمل",
+  "loginUserLabel": "اسم المستخدم أو كود الموظف",
+  "passwordLabel": "كلمة المرور",
+  "loginOwnerNote": "الحساب ينشئه مالك النظام",
+  "forgotPasswordLink": "نسيت كلمة المرور؟",
+  "loginButton": "دخول",
+  "loginPlatforms": "Android • iOS • المتصفح — بنفس الحساب",
+  "forgotTitle": "نسيت كلمة المرور؟",
+  "forgotSubtitle": "أدخل بياناتك وسيصل طلب إعادة التعيين لمالك النظام",
+  "employeeCode": "كود الموظف",
+  "nationalId": "رقم الهوية",
+  "nationalIdHint": "أدخل رقم الهوية",
+  "forgotNote": "كلمات المرور ينشئها ويغيّرها مالك النظام فقط، حفاظًا على أمان الحسابات.",
+  "sendRequest": "إرسال الطلب",
+  "backToLogin": "رجوع لتسجيل الدخول",
+  "requestSentTitle": "تم إرسال طلبك",
+  "forgotSentSubtitle": "سيتواصل معك مالك النظام بكلمة مرور جديدة",
+  "requestNumber": "رقم الطلب",
+  "sentTo": "أُرسل إلى",
+  "systemOwner": "مالك النظام",
+  "navHome": "الرئيسية",
+  "navRecord": "سجلّي",
+  "navPunch": "بصمة",
+  "navRequests": "طلباتي",
+  "navProfile": "حسابي",
+  "navTeam": "فريقي",
+  "navRental": "الإيجارات",
+  "greetingEvening": "مساء الخير",
+  "thisWeek": "هذا الأسبوع",
+  "myScheduleLink": "جدولي ←",
+  "services": "الخدمات",
+  "punchIn": "تسجيل الحضور",
+  "punchOut": "تسجيل الانصراف",
+  "insidePunchWindow": "داخل نافذة البصمة",
+  "punchedInAt": "حضرت {time}",
+  "@punchedInAt": {
+    "placeholders": {
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "nowLabel": "الوقت الآن ",
+  "graceLeftLabel": " — باقي على نهاية السماح ",
+  "workDurationLabel": "مدة العمل ",
+  "expectedOutLabel": " — الانصراف المتوقع ",
+  "tileRecord": "سجلّي",
+  "tileRecordSub": "حضوري يومًا بيوم",
+  "tileSchedule": "جدولي",
+  "tileScheduleSub": "الوردية الأسبوعية",
+  "tileRequests": "طلباتي",
+  "tileRequestsSub": "إجازة، تصحيح بصمة",
+  "tileProfile": "بياناتي",
+  "tileProfileSub": "للاطلاع فقط",
+  "tileInbox": "الرسائل",
+  "tileInboxSub": "إنذارات وخطابات وتكليفات",
+  "mySitesCount": "مواقعي: {count}",
+  "@mySitesCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "recenter": "إعادة تحديد الموقع",
+  "locating": "جارٍ تحديد موقعك…",
+  "locatingHint": "يُقرأ الموقع الآن فقط، بدون تتبع",
+  "insideSite": "داخل نطاق {site}",
+  "@insideSite": {
+    "placeholders": {
+      "site": {
+        "type": "Object"
+      }
+    }
+  },
+  "autoPickedSite": "تم اختيار الموقع تلقائيًا من مواقعك",
+  "outsideSites": "أنت خارج نطاق مواقعك",
+  "nearestSite": "أقرب موقع: {site} — النطاق {range}",
+  "@nearestSite": {
+    "placeholders": {
+      "range": {
+        "type": "Object"
+      },
+      "site": {
+        "type": "Object"
+      }
+    }
+  },
+  "freePunchLocating": "بصمة حرة — جارٍ تحديد مكانك…",
+  "freePunchOk": "بصمة حرة — مسموح لك من أي مكان",
+  "freeDistance": "حر",
+  "checkActive": "موظف نشط",
+  "checkNotOnLeave": "ليس في إجازة",
+  "checkShiftToday": "وردية اليوم 8 م",
+  "checkInWindow": "داخل نافذة البصمة",
+  "checkInRange": "داخل نطاق الموقع",
+  "checkNotDuplicate": "غير مكرر",
+  "askEngineer": "لا أستطيع التسجيل؟ اطلب من المهندس",
+  "askEngineerSent": "أُرسل تنبيه لمهندس الموقع م. خالد منصور ليسجلك يدويًا",
+  "punchedInTitle": "تم تسجيل الحضور",
+  "punchedOutTitle": "تم تسجيل الانصراف",
+  "siteLabel": "الموقع",
+  "statusLabel": "الحالة",
+  "onTimeGrace": "في الوقت (ضمن السماح)",
+  "freeOnTime": "بصمة حرة — في الوقت",
+  "shiftComplete": "وردية مكتملة — 11:55 س",
+  "timeFrom": "الوقت من",
+  "serverTime": "الخادم — غير قابل للتعديل",
+  "done": "تم",
+  "punchVisibleToast": "ظهر حضورك لدى الإدارة الآن",
+  "metersShort": "{value} م",
+  "@metersShort": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "scheduleTitle": "جدولي الأسبوعي",
+  "weeklyRecurring": "متكرر أسبوعيًا",
+  "restDay": "راحة",
+  "punchRules": "قواعد البصمة",
+  "lateGrace": "السماح بالتأخير",
+  "noDeduction": "بدون خصم",
+  "punchWindow": "نافذة البصمة",
+  "appClosesAfter": "بعدها يُغلق التطبيق",
+  "bandOnTime": "في الوقت",
+  "bandLate": "متأخر — الخصم حسب قرار المالك",
+  "bandManual": "تسجيل يدوي",
+  "bandAfter": "بعد {time}",
+  "@bandAfter": {
+    "placeholders": {
+      "time": {
+        "type": "Object"
+      }
+    }
+  },
+  "recordTitle": "سجلّي",
+  "statPresent": "حضور",
+  "statLate": "تأخير",
+  "statAbsent": "غياب",
+  "statManual": "يدوي",
+  "filterAll": "الكل",
+  "kindApp": "تطبيق",
+  "kindManual": "يدوي",
+  "kindCorrection": "تصحيح",
+  "kindAbsent": "غياب",
+  "inLabel": "دخول",
+  "outLabel": "خروج",
+  "requestsTitle": "طلباتي",
+  "requestsRaisedTitle": "طلباتي المرفوعة",
+  "filterPending": "معلق",
+  "filterApproved": "معتمد",
+  "filterRejected": "مرفوض",
+  "newRequest": "طلب جديد",
+  "fabManual": "تسجيل يدوي",
+  "fabSafety": "طلب سيفتي",
+  "chooseRequestType": "اختر نوع الطلب",
+  "reqCorrection": "تصحيح بصمة",
+  "reqCorrectionSub": "نسيت الحضور أو الانصراف، أو وقت خاطئ",
+  "reqLeave": "طلب إجازة",
+  "reqLeaveSub": "سنوية، مرضية، اضطرارية، بدون راتب",
+  "reqOther": "طلب آخر",
+  "reqOtherSub": "ملاحظة أو طلب للإدارة",
+  "stepRequester": "مقدم الطلب",
+  "stepEngineer": "مهندس الموقع",
+  "stepHr": "الموارد البشرية",
+  "stepDone": "تم",
+  "stepYou": "أنت",
+  "stepOwner": "مالك النظام",
+  "stepRegister": "تسجيل",
+  "stepProjectManager": "مدير المشروع",
+  "stepManager": "المدير المباشر",
+  "reqSentSub": "تقدر تتابع حالته من طلباتي",
+  "waitingFor": "بانتظار",
+  "requestType": "نوع الطلب",
+  "followInRequests": "متابعة في طلباتي",
+  "nowSuffix": "{no} • الآن",
+  "@nowSuffix": {
+    "placeholders": {
+      "no": {
+        "type": "Object"
+      }
+    }
+  },
+  "approvalPath": "مسار الموافقة",
+  "currentRecord": "السجل الحالي — {day}",
+  "@currentRecord": {
+    "placeholders": {
+      "day": {
+        "type": "Object"
+      }
+    }
+  },
+  "missingOut": "انصراف ناقص",
+  "dayLabel": "اليوم",
+  "correctionType": "نوع التصحيح",
+  "corrForgotOut": "نسيت الانصراف",
+  "corrForgotIn": "نسيت الحضور",
+  "corrWrongTime": "وقت خاطئ",
+  "corrWrongSite": "موقع خاطئ",
+  "corrOutTime": "وقت الانصراف الصحيح",
+  "corrInTime": "وقت الحضور الصحيح",
+  "corrTime": "الوقت الصحيح",
+  "corrSite": "الموقع الصحيح",
+  "reasonLabel": "السبب",
+  "attachOptional": "إرفاق ملف (اختياري)",
+  "sendCorrection": "إرسال طلب التصحيح",
+  "leaveType": "نوع الإجازة",
+  "leaveAnnual": "سنوية",
+  "leaveSick": "مرضية",
+  "leaveEmergency": "اضطرارية",
+  "leaveUnpaid": "بدون راتب",
+  "fromLabel": "من",
+  "toLabel": "إلى",
+  "durationDays": "المدة: {days} أيام",
+  "@durationDays": {
+    "placeholders": {
+      "days": {
+        "type": "Object"
+      }
+    }
+  },
+  "expectedReturn": "العودة المتوقعة: {date}",
+  "@expectedReturn": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "substitute": "الموظف البديل (اختياري)",
+  "chooseEmployee": "اختر موظفًا",
+  "notesOptional": "ملاحظات (اختياري)",
+  "attachSickDoc": "إرفاق مستند — مطلوب للإجازة المرضية",
+  "leaveNote": "بعد الاعتماد يتوقف تسجيل الحضور من التطبيق خلال أيام الإجازة، ويُطبع نموذج الإجازة بتوقيعات المعتمدين.",
+  "sendLeave": "إرسال طلب الإجازة",
+  "leaveItemTitle": "إجازة {type} — {days} أيام",
+  "@leaveItemTitle": {
+    "placeholders": {
+      "days": {
+        "type": "Object"
+      },
+      "type": {
+        "type": "Object"
+      }
+    }
+  },
+  "categoryLabel": "التصنيف",
+  "catAdmin": "شؤون إدارية",
+  "catHousing": "سكن",
+  "catTransport": "مواصلات",
+  "catLetter": "خطاب / شهادة",
+  "catComplaint": "شكوى أو اقتراح",
+  "catOther": "أخرى",
+  "subjectLabel": "العنوان",
+  "detailsLabel": "التفاصيل",
+  "otherNote": "يصل الطلب للموارد البشرية، ويظهر في طلباتي بحالته.",
+  "activeStatus": "● نشط",
+  "readOnlyNote": "البيانات للاطلاع فقط — أي تعديل يتم من الإدارة",
+  "nameLabel": "الاسم",
+  "jobLabel": "المهنة",
+  "mySites": "مواقعي المحددة",
+  "mySitesSub": "{count} مواقع يمكنك التسجيل منها",
+  "@mySitesSub": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "logout": "تسجيل الخروج",
+  "sitesNote": "يمكنك تسجيل الحضور والانصراف من هذه المواقع فقط. يحددها مالك النظام.",
+  "rangeLabel": "النطاق {range}",
+  "@rangeLabel": {
+    "placeholders": {
+      "range": {
+        "type": "Object"
+      }
+    }
+  },
+  "insideNow": "داخل النطاق الآن",
+  "newMessageToAdmin": "✉ رسالة جديدة للإدارة",
+  "tabLetters": "خطاباتي",
+  "tabMine": "رسائلي",
+  "tabCircs": "التعاميم",
+  "composeTitle": "رسالة للإدارة",
+  "topicLabel": "الموضوع",
+  "topicHint": "مثال: طلب سلفة",
+  "messageHint": "اكتب رسالتك…",
+  "sendToAdmin": "إرسال للإدارة",
+  "msgMine": "رسالة مني",
+  "msgCirc": "تعميم",
+  "msgWarn": "إنذار",
+  "msgTask": "تكليف / مهمة خارجية",
+  "msgLetter": "خطاب",
+  "dueDate": "موعد التنفيذ {date}",
+  "@dueDate": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "meLabel": "أنا",
+  "adminLabel": "الإدارة",
+  "replyHint": "اكتب ردك…",
+  "send": "إرسال",
+  "sendReply": "إرسال الرد",
+  "acknowledge": "تم الاطلاع",
+  "yourReply": "💬 ردك: {text}",
+  "@yourReply": {
+    "placeholders": {
+      "text": {
+        "type": "Object"
+      }
+    }
+  },
+  "writeReplyFirst": "اكتب الرد أولًا",
+  "sentOk": "تم الإرسال ✓",
+  "replySentToAdmin": "تم إرسال ردك للإدارة ✓",
+  "ackToast": "تم تسجيل الاطلاع",
+  "writeSubjectBody": "اكتب الموضوع والرسالة",
+  "messageSentToAdmin": "تم إرسال رسالتك للإدارة ✓",
+  "adminReplied": "ردت الإدارة على رسالتك",
+  "nowWord": "الآن",
+  "teamTitle": "فريقي",
+  "teamWithMe": "{count} معي",
+  "@teamWithMe": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "teamNote": "حدد الموظفين اللي معاك. يظهرون أولًا ومحددين تلقائيًا في التسجيل اليدوي ورفع الإضافيات.",
+  "searchHint": "ابحث بالاسم أو الكود",
+  "segWithMe": "معي",
+  "segAllEmployees": "كل الموظفين",
+  "withMeToggle": "✓ معي",
+  "addToggle": "+ إضافة",
+  "saveTeam": "حفظ الفريق",
+  "teamSaved": "تم حفظ الفريق",
+  "@teamSaved": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "engPunchCaption": "بصمتي — وردية اليوم",
+  "teamToday": "فريقي اليوم",
+  "teamTodaySub": "{count} موظفين معي • {site}",
+  "@teamTodaySub": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      },
+      "site": {
+        "type": "Object"
+      }
+    }
+  },
+  "editTeam": "تعديل الفريق",
+  "quickActions": "إجراءات سريعة",
+  "tileManual": "تسجيل حضور يدوي",
+  "tileManualSub": "بصورة إثبات",
+  "tileExtras": "رفع الإضافيات",
+  "tileExtrasSub": "جمعة أو مناسبة",
+  "tileRental": "تحضير الإيجارات",
+  "tileRentalSub": "من تاريخ إلى تاريخ",
+  "tileStop": "إيقاف عامل إيجاري",
+  "tileStopSub": "طلب إيقاف للاعتماد",
+  "tileTeamSub": "حدد الموظفين معك",
+  "tileMyRequestsSub": "متابعة الاعتمادات",
+  "tileSafety": "طلب سيفتي",
+  "tileSafetySub": "مهمات سلامة للموظفين",
+  "tileEquip": "المعدات",
+  "tileEquipSub": "تحميل معدات على الموقع",
+  "tileMessages": "الرسائل",
+  "tileMessagesSub": "خطابات وتكليفات وتعاميم",
+  "chooseEmployees": "اختر الموظفين",
+  "chooseEmployeesSub": "فريقك محدد تلقائيًا — ويمكنك اختيار أي موظف من الشركة",
+  "segMyTeam": "فريقي ({count})",
+  "@segMyTeam": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "noEmployeeSelected": "لم يتم اختيار موظف",
+  "movementDetails": "تفاصيل الحركة",
+  "movementType": "نوع الحركة",
+  "mvIn": "حضور",
+  "mvOut": "انصراف",
+  "mvBoth": "الاثنان",
+  "dateTime": "التاريخ والوقت",
+  "rsPhone": "عطل الجوال",
+  "rsNoNet": "لا يوجد إنترنت",
+  "rsGps": "خطأ في الموقع",
+  "rsNoSmart": "لا يملك جوالًا ذكيًا",
+  "rsWindow": "انتهاء نافذة البصمة",
+  "manualNotesHint": "مثلًا: جوال الموظف مكسور، حضر مع الفريق",
+  "photoProof": "صورة الإثبات",
+  "photoNote": "صورة الإثبات مفعّلة من مالك النظام. التقط صورة تُظهر الموظف في مكان العمل.",
+  "photoTaken": "تم التقاط الصورة — مع الوقت وموقع جوالك",
+  "takePhoto": "التقاط الصورة",
+  "reviewSend": "مراجعة وإرسال",
+  "employeesLabel": "الموظفون",
+  "movementLabel": "الحركة",
+  "timeLabel": "الوقت",
+  "photoVisible": "تظهر للمعتمدين فقط",
+  "approvalPathOwner": "مسار الاعتماد (يحدده المالك)",
+  "stepUpload": "أنت\nرفع",
+  "stepOwnerTwo": "مالك\nالنظام",
+  "stepRecordAttendance": "تسجيل\nالحضور",
+  "next": "التالي",
+  "sendForApproval": "إرسال للاعتماد",
+  "sentForApproval": "أُرسل للاعتماد",
+  "notCountedUntil": "لا يُحتسب الحضور قبل الاعتماد النهائي",
+  "manualItemTitle": "حضور يدوي — {count} موظف",
+  "@manualItemTitle": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "segFriday": "جمعة",
+  "segOccasion": "مناسبة",
+  "segHours": "ساعات",
+  "chooseSite": "اختر الموقع",
+  "employeesSelected": "الموظفون — تم تحديد {count}",
+  "@employeesSelected": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "totalHours": " • إجمالي {hours} ساعة",
+  "@totalHours": {
+    "placeholders": {
+      "hours": {
+        "type": "Object"
+      }
+    }
+  },
+  "selectMyTeam": "تحديد فريقي",
+  "hoursValue": "{hours} س",
+  "@hoursValue": {
+    "placeholders": {
+      "hours": {
+        "type": "Object"
+      }
+    }
+  },
+  "extrasNote": "يمر بسلسلة اعتماد الإضافيات: مدير المشروع ← المالك. لا يُسمح بتكرار نفس الموظف لنفس اليوم.",
+  "submitExtras": "رفع الإضافي — {count} موظفين",
+  "@submitExtras": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "chooseSiteFirst": "اختر الموقع أولًا",
+  "extrasSent": "تم رفع الإضافي",
+  "extrasSentSub": "{kind} — {site} — بانتظار الاعتماد",
+  "@extrasSentSub": {
+    "placeholders": {
+      "kind": {
+        "type": "Object"
+      },
+      "site": {
+        "type": "Object"
+      }
+    }
+  },
+  "extrasItemTitle": "إضافي {kind} — {count} موظفين",
+  "@extrasItemTitle": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      },
+      "kind": {
+        "type": "Object"
+      }
+    }
+  },
+  "periodDays": "الفترة: {days} أيام",
+  "@periodDays": {
+    "placeholders": {
+      "days": {
+        "type": "Object"
+      }
+    }
+  },
+  "changePeriod": "تغيير الفترة",
+  "presentOf": "حاضر {n} من {total} — {days} يومًا",
+  "@presentOf": {
+    "placeholders": {
+      "days": {
+        "type": "Object"
+      },
+      "n": {
+        "type": "Object"
+      },
+      "total": {
+        "type": "Object"
+      }
+    }
+  },
+  "selectAll": "تحديد الكل",
+  "submitRental": "رفع التحضير للاعتماد",
+  "dupWarning": "⚠ محضّر في موقع آخر يوم {date}",
+  "@dupWarning": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "workerDays": "{job} • {days} أيام",
+  "@workerDays": {
+    "placeholders": {
+      "days": {
+        "type": "Object"
+      },
+      "job": {
+        "type": "Object"
+      }
+    }
+  },
+  "dupToast": "⚠ لا يمكن تحضير العامل مرتين لنفس التاريخ — محضّر في {site} يوم {date}",
+  "@dupToast": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "site": {
+        "type": "Object"
+      }
+    }
+  },
+  "rentalSentToast": "رُفع تحضير {range} لاعتماد مدير المشروع",
+  "@rentalSentToast": {
+    "placeholders": {
+      "range": {
+        "type": "Object"
+      }
+    }
+  },
+  "calHintStart": "اضغط يوم البداية ثم يوم النهاية",
+  "calHintEnd": "اختر يوم النهاية",
+  "calHintRange": "من {from} إلى {to} — {days} أيام",
+  "@calHintRange": {
+    "placeholders": {
+      "days": {
+        "type": "Object"
+      },
+      "from": {
+        "type": "Object"
+      },
+      "to": {
+        "type": "Object"
+      }
+    }
+  },
+  "confirmPeriod": "تأكيد الفترة",
+  "calWeekdays": "س,ح,ن,ث,ر,خ,ج",
+  "workerLabel": "العامل",
+  "stopDate": "تاريخ الإيقاف",
+  "stopReason": "سبب الإيقاف",
+  "stNoNeed": "عدم الحاجة",
+  "stWorkerRequest": "طلب العامل",
+  "stDiscipline": "عدم الانضباط",
+  "stopNote": "بعد الاعتماد يظهر العامل متوقفًا في مسير الشهر، ويتاح للمالك تصفية حسابه بالكامل.",
+  "stepOwnerShort": "المالك",
+  "sendStop": "إرسال طلب الإيقاف",
+  "stopSentToast": "أُرسل طلب إيقاف {name} لاعتماد مدير المشروع",
+  "@stopSentToast": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "forWhom": "لمن الطلب؟",
+  "forWhomSub": "اختر الموظفين — تقدر تختار أكثر من شخص",
+  "segRentalLabor": "عمالة إيجارية",
+  "itemsNeeded": "الأصناف المطلوبة",
+  "itemsNeededSub": "اختر لكل شخص حتى 3 أصناف",
+  "pickCount": "{n} / 3",
+  "@pickCount": {
+    "placeholders": {
+      "n": {
+        "type": "Object"
+      }
+    }
+  },
+  "chooseSize": "{group} — اختر المقاس",
+  "@chooseSize": {
+    "placeholders": {
+      "group": {
+        "type": "Object"
+      }
+    }
+  },
+  "chooseKind": "{group} — اختر النوع",
+  "@chooseKind": {
+    "placeholders": {
+      "group": {
+        "type": "Object"
+      }
+    }
+  },
+  "recentWarnHint": "⚠ استلم نفس الصنف خلال آخر 3 أشهر — القرار للمالك",
+  "maxItems": "الحد الأقصى 3 أصناف لكل شخص",
+  "reviewRequest": "مراجعة الطلب",
+  "receivedWarn": "استلم {item} قبل {days} يومًا ({date}) — أقل من 3 أشهر. القرار للمالك.",
+  "@receivedWarn": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      },
+      "days": {
+        "type": "Object"
+      },
+      "item": {
+        "type": "Object"
+      }
+    }
+  },
+  "stockTotal": "إجمالي الصرف من المخزون",
+  "stockChip": "{item} × {qty} (المتاح {stock})",
+  "@stockChip": {
+    "placeholders": {
+      "item": {
+        "type": "Object"
+      },
+      "qty": {
+        "type": "Object"
+      },
+      "stock": {
+        "type": "Object"
+      }
+    }
+  },
+  "safetyNote": "المالك يوافق أو يرفض لكل موظف. بعد الموافقة يُسجَّل الصرف في صفحة السيفتي ويُخصم من المخزون تلقائيًا.",
+  "stepIssue": "الصرف والخصم",
+  "nextWithCount": "التالي — {count} موظفين",
+  "@nextWithCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "pickItemEach": "اختر صنفًا لكل شخص",
+  "sendToOwner": "إرسال الطلب للمالك",
+  "safetySent": "أُرسل طلب السيفتي",
+  "safetySentSub": "لا يُخصم من المخزون قبل موافقة المالك",
+  "safetyItemTitle": "طلب سيفتي — {count} موظفين",
+  "@safetyItemTitle": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "equipTitle": "معدات المواقع",
+  "pickSiteStep": "1. اختر الموقع (من مواقعنا)",
+  "onSiteNow": "على هذا الموقع الآن",
+  "loadNewStep": "2. حمّل معدات جديدة على الموقع",
+  "fromDate": "من تاريخ",
+  "loadButton": "تحميل {count} على {site}",
+  "@loadButton": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      },
+      "site": {
+        "type": "Object"
+      }
+    }
+  },
+  "chooseEquipFirst": "اختر المعدات أولًا",
+  "equipNote": "المعدات اللي بتحمّلها بتظهر للإدارة في الداشبورد ← المعدات ← تسجيلات المهندسين، وتتحسب تكلفتها على الموقع.",
+  "working": "تعمل",
+  "broken": "عطل",
+  "reportFault": "تسجيل عطل",
+  "markFixed": "تم الإصلاح",
+  "releaseEquip": "إنهاء / إرجاع من الموقع",
+  "equipSince": "{code} • منذ {date}",
+  "@equipSince": {
+    "placeholders": {
+      "code": {
+        "type": "Object"
+      },
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "equipAvailable": "{code} • متاحة",
+  "@equipAvailable": {
+    "placeholders": {
+      "code": {
+        "type": "Object"
+      }
+    }
+  },
+  "noEquipOnSite": "لا توجد معدات على هذا الموقع",
+  "allEquipLoaded": "كل المعدات محمّلة على مواقع",
+  "faultToast": "تم تسجيل العطل — وصل للإدارة",
+  "fixedToast": "تم تسجيل الإصلاح",
+  "releasedToast": "تم إنهاء المعدة من الموقع",
+  "loadedToast": "تم تحميل {count} معدة على {site} ✓",
+  "@loadedToast": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      },
+      "site": {
+        "type": "Object"
+      }
+    }
+  },
+  "permissionsBy": "صلاحياتك يحددها مالك النظام",
+  "availableActions": "إجراءات متاحة لك",
+  "permAllowed": "✓ {name}",
+  "@permAllowed": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "permDenied": "✕ {name}",
+  "@permDenied": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "tileSafetyWorkersSub": "مهمات سلامة للعمال",
+  "locationErrorTitle": "تعذر تحديد الموقع",
+  "locationDenied": "اسمح للتطبيق بالوصول لموقعك علشان تسجل الحضور",
+  "locationDeniedForever": "صلاحية الموقع مرفوضة — فعّلها من الإعدادات",
+  "locationServiceOff": "خدمة الموقع (GPS) مقفولة — شغّلها وحاول تاني",
+  "locationTimeout": "تعذر تحديد موقعك — جرّب في مكان مفتوح وحاول تاني",
+  "locationMocked": "تم اكتشاف موقع وهمي — أوقف تطبيقات تغيير الموقع",
+  "retry": "إعادة المحاولة",
+  "openSettings": "فتح الإعدادات",
+  "accuracyLabel": "دقة ±{m} م",
+  "@accuracyLabel": {
+    "placeholders": {
+      "m": {
+        "type": "Object"
+      }
+    }
+  },
+  "kmShort": "{value} كم",
+  "@kmShort": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "demoAccounts": "حسابات تجريبية (للمعاينة)",
+  "roleEmployee": "موظف",
+  "roleEngineer": "مهندس موقع",
+  "roleSupervisor": "مراقب عمال",
+  "loginRequired": "أدخل اسم المستخدم وكلمة المرور",
+  "dashboardAccount": "هذا الحساب خاص بلوحة التحكم وليس تطبيق الجوال",
+  "passwordHint": "أدخل كلمة المرور",
+  "userHint": "رقم الحساب أو البريد الإلكتروني",
+  "changePasswordTitle": "تغيير كلمة المرور",
+  "changePasswordSub": "يجب تغيير كلمة المرور قبل المتابعة",
+  "currentPassword": "كلمة المرور الحالية",
+  "newPassword": "كلمة المرور الجديدة",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "passwordsMismatch": "كلمتا المرور غير متطابقتين",
+  "passwordTooShort": "كلمة المرور 6 أحرف على الأقل",
+  "save": "حفظ",
+  "resetCode": "رمز الاستعادة",
+  "resetCodeHint": "الرمز المرسل إليك",
+  "sendCode": "إرسال الرمز",
+  "resetPassword": "تعيين كلمة المرور",
+  "passwordChanged": "تم تغيير كلمة المرور",
+  "identifierLabel": "رقم الحساب أو البريد",
+  "codeSent": "تم إرسال رمز الاستعادة",
+  "greetingMorning": "صباح الخير",
+  "loadError": "تعذر تحميل البيانات",
+  "emptyList": "لا توجد بيانات بعد",
+  "noShiftToday": "لا توجد وردية اليوم",
+  "shiftOfDay": "وردية اليوم — {date}",
+  "@shiftOfDay": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "shiftEndsNextDay": "تنتهي صباح {day}",
+  "@shiftEndsNextDay": {
+    "placeholders": {
+      "day": {
+        "type": "Object"
+      }
+    }
+  },
+  "graceChip": "سماح {value}",
+  "@graceChip": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "windowChip": "نافذة البصمة {value}",
+  "@windowChip": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "lateByLabel": " — متأخر ",
+  "shiftDoneToday": "أنهيت ورديتك اليوم — {value}",
+  "@shiftDoneToday": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "workedLabel": "مدة العمل: ",
+  "stWaiting": "لم يسجّل",
+  "stPresent": "حاضر",
+  "stLate": "متأخر",
+  "stAbsent": "غائب",
+  "stLeave": "إجازة",
+  "stOff": "راحة",
+  "stCheckedIn": "في العمل",
+  "stManual": "يدوي",
+  "teamNoteApi": "فريقك حسب المواقع المسندة لك، مع حالة حضور كل موظف اليوم.",
+  "teamCount": "{count} موظف",
+  "@teamCount": {
+    "placeholders": {
+      "count": {
+        "type": "Object"
+      }
+    }
+  },
+  "sitesLine": "مواقعي: {names}",
+  "@sitesLine": {
+    "placeholders": {
+      "names": {
+        "type": "Object"
+      }
+    }
+  },
+  "viewAll": "عرض الكل",
+  "chk_active": "موظف نشط",
+  "chk_shift": "وردية محددة",
+  "chk_leave": "ليس في إجازة",
+  "chk_workingDay": "يوم عمل",
+  "chk_window": "داخل نافذة البصمة",
+  "chk_range": "داخل نطاق الموقع",
+  "chk_sequence": "غير مكرر",
+  "chk_device": "الجهاز مفعّل",
+  "checkingGate": "جارٍ التحقق من شروط البصمة…",
+  "blockedTitle": "لا يمكن تسجيل البصمة الآن",
+  "selfieNeeded": "التقط صورة سيلفي لتوثيق البصمة",
+  "lateStatus": "متأخر {value}",
+  "@lateStatus": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "onTimeStatus": "في الوقت",
+  "workedTotal": "مدة العمل {value}",
+  "@workedTotal": {
+    "placeholders": {
+      "value": {
+        "type": "Object"
+      }
+    }
+  },
+  "siteRangeLine": "{site} — النطاق {range}",
+  "@siteRangeLine": {
+    "placeholders": {
+      "site": {
+        "type": "Object"
+      },
+      "range": {
+        "type": "Object"
+      }
+    }
+  },
+  "unavailableTitle": "الخدمة غير متاحة حالياً",
+  "unavailableSub": "سيتم تفعيل هذه الخدمة قريباً.",
+  "filterCancelled": "ملغى",
+  "cancelRequest": "إلغاء الطلب",
+  "cancelRequestAsk": "هل تريد إلغاء هذا الطلب؟",
+  "requestCancelled": "تم إلغاء الطلب",
+  "requestDetails": "تفاصيل الطلب",
+  "siteNone": "لا يوجد موقع",
+  "reqManualTile": "حضور يدوي لفريقك",
+  "reqManualSub": "سجّل حضور/انصراف موظفين تعذّر عليهم البصمة",
+  "rsExternal": "مهمة خارجية",
+  "rsTraining": "تدريب",
+  "rsPermission": "استئذان",
+  "chooseDate": "اختر التاريخ",
+  "confirm": "تأكيد",
+  "settingsTitle": "الإعدادات",
+  "languageLabel": "اللغة",
+  "languageValue": "العربية",
+  "darkMode": "الوضع الداكن",
+  "departmentLabel": "القسم",
+  "custodyTitle": "العهدة",
+  "documentsTitle": "المستندات",
+  "docExpiry": "تنتهي {date}",
+  "@docExpiry": {
+    "placeholders": {
+      "date": {
+        "type": "Object"
+      }
+    }
+  },
+  "docExpired": "منتهي",
+  "docDaysLeft": "متبقٍ {n} يوم",
+  "@docDaysLeft": {
+    "placeholders": {
+      "n": {
+        "type": "Object"
+      }
+    }
+  },
+  "distanceAway": "تبعد {d}",
+  "@distanceAway": {
+    "placeholders": {
+      "d": {
+        "type": "Object"
+      }
+    }
+  },
+  "notificationsTitle": "الإشعارات",
+  "markAllRead": "قراءة الكل",
+  "fromCamera": "التقاط بالكاميرا",
+  "fromGallery": "اختيار من المعرض",
+  "attachedFile": "تم إرفاق: {name}",
+  "@attachedFile": {
+    "placeholders": {
+      "name": {
+        "type": "Object"
+      }
+    }
+  },
+  "attachRequired": "أرفق المستند المطلوب",
+  "chooseTime": "اختر الوقت",
+  "checkOutTime": "وقت الانصراف",
+  "checkInTime": "وقت الحضور",
+  "retakePhoto": "إعادة التصوير",
+  "takeProofPhoto": "التقط صورة الإثبات",
+  "serviceSoon": "هذه الخدمة بانتظار تفعيلها من الخادم",
+  "noRecordDay": "لا يوجد سجل لهذا اليوم",
+  "noEmployees": "لا يوجد موظفون",
+  "attachmentsLabel": "المرفقات",
+  "decidedByLabel": "صاحب القرار",
+  "requesterLabel": "مقدم الطلب",
+  "equipSkipped": "لم تُنقل: {names}",
+  "@equipSkipped": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "clearSelection": "إلغاء التحديد",
+  "searchSite": "ابحث باسم الموقع",
+  "searchAny": "ابحث…",
+  "searchEquip": "ابحث باسم المعدة أو الكود",
+  "searchMessages": "ابحث في الرسائل",
+  "searchRequests": "ابحث برقم الطلب أو العنوان",
+  "teamDroppedOffSite": "تمت إزالة {count} من خارج مواقعك من فريقك",
+  "addRentalWorker": "تعيين عامل إيجاري",
+  "rwName": "اسم العامل",
+  "rwIqama": "رقم الإقامة",
+  "rwNationality": "الجنسية",
+  "rwJob": "المهنة",
+  "rwDailyRate": "اليومية (ر.س)",
+  "rwStart": "تاريخ البدء",
+  "rwSent": "تم إرسال تعيين {name} للاعتماد",
+  "rwInvalid": "أكمل الاسم والمهنة والموقع واليومية",
+  "@teamDroppedOffSite": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "@rwSent": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "fileOpenFailed": "تعذر فتح الملف",
+  "openInBrowser": "فتح في المتصفح",
+  "tileAddRental": "تعيين عامل إيجاري",
+  "tileAddRentalSub": "عامل جديد على الموقع",
+  "deviceAutoRequested": "أُرسل طلب تفعيل هذا الجهاز تلقائيًا، بانتظار موافقة الإدارة",
+  "changePhoto": "تغيير الصورة",
+  "photoUpdated": "تم تحديث الصورة",
+  "safetyWarnings": "تنبيهات من المستودع:",
+  "addAnotherPhoto": "إضافة صورة أخرى ({count}/{max})",
+  "@addAnotherPhoto": {"placeholders": {"count": {"type": "int"}, "max": {"type": "int"}}},
+  "rentalPending": "بانتظار اعتماد التعيين",
+  "rentalPendingToast": "لا يمكن تحضيره قبل اعتماد طلب تعيينه",
+  "deviceNotActive": "الجهاز غير مفعّل",
+  "deviceWaitApproval": "بعد موافقة الإدارة سجّل الدخول مرة أخرى من نفس الجهاز.",
+  "deviceAlreadyAsked": "الطلب مُرسل من قبل وما زال بانتظار موافقة الإدارة.",
+  "gotIt": "حسنًا"
+}
