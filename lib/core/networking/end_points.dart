@@ -1,7 +1,7 @@
 /// Najm HR mobile API (`/api/v1`). Every route answers
 /// `{success, message, code?, data | errors}`.
 abstract final class EndPoints {
-  static const String baseUrl = 'https://negm.cusmohub.store/api/v1/';
+  static const String baseUrl = 'https://nejm-live.cusmohub.store/api/v1/';
 
   // session
   static const String login = 'auth/login';
