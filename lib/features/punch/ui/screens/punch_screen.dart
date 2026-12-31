@@ -54,6 +54,8 @@ class _PunchScreenState extends State<PunchScreen> with SingleTickerProviderStat
           showPunchDone(context, s);
         } else if (s.status == PunchStatus.blocked && s.message != null && s.run > 0) {
           if (s.ctx?.allowed == false && s.code != s.ctx?.blockedCode) AppToast.show(context, s.message!);
+        } else if (s.status == PunchStatus.ready && s.message != null) {
+          AppToast.show(context, s.message!); // not sent: no connection
         }
         if (s.status.index < PunchStatus.ready.index) _motion.value = 0;
         if (s.status == PunchStatus.ready || s.status == PunchStatus.outside || s.status == PunchStatus.blocked) {

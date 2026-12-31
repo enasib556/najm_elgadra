@@ -5,7 +5,6 @@ import 'package:hr/core/app_features/session_cubit/session_cubit.dart';
 import 'package:hr/core/app_features/session_cubit/session_repo.dart';
 import 'package:hr/core/app_features/settings_cubit/settings_cubit.dart';
 import 'package:hr/core/networking/api_service.dart';
-import 'package:hr/core/services/camera_service.dart';
 import 'package:hr/core/services/device_binding.dart';
 import 'package:hr/core/services/device_service.dart';
 import 'package:hr/core/services/location_service.dart';
@@ -42,7 +41,6 @@ void diInit() {
   getIt.registerLazySingleton<ApiService>(() => ApiService(Dio()));
   getIt.registerLazySingleton<LocationService>(LocationService.new);
   getIt.registerLazySingleton<DeviceService>(DeviceService.new);
-  getIt.registerLazySingleton<CameraService>(CameraService.new);
   getIt.registerLazySingleton<DeviceBinding>(() => DeviceBinding(getIt<ApiService>(), getIt<DeviceService>()));
 
   // Repositories
@@ -83,7 +81,7 @@ void diInit() {
   );
   getIt.registerFactory<InboxCubit>(() => InboxCubit(getIt<InboxRepo>()));
   getIt.registerFactory<ManualCubit>(
-    () => ManualCubit(getIt<RequestsRepo>(), getIt<SessionCubit>(), getIt<TeamCubit>(), getIt<CameraService>()),
+    () => ManualCubit(getIt<RequestsRepo>(), getIt<SessionCubit>(), getIt<TeamCubit>()),
   );
   getIt.registerFactory<ProfileCubit>(() => ProfileCubit(getIt<ProfileRepo>(), getIt<LocationService>()));
   getIt.registerFactory<RecordCubit>(() => RecordCubit(getIt<RecordRepo>()));

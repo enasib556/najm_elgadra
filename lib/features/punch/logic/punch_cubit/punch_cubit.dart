@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math';
 import 'dart:ui';
 
@@ -23,8 +24,10 @@ class PunchCubit extends Cubit<PunchState> {
   final DeviceBinding? _binding;
   final SessionCubit? _session;
   LocationFix? _fix;
+  Timer? _retry;
 
   Future<void> start() async {
+    _retry?.cancel();
     final run = state.run + 1;
     emit(PunchState(run: run));
     final fix = await _location.current();
@@ -48,8 +51,10 @@ class PunchCubit extends Cubit<PunchState> {
             accuracy: fix.accuracy,
             message: ctx.blockedMessage,
             code: ctx.blockedCode,
+            wait: ctx.wait,
           ),
         );
+        _retryAfter(ctx.wait);
       },
       failure: (f) => emit(
         PunchState(run: run, status: PunchStatus.error, accuracy: fix.accuracy, message: f.getAllError(), code: f.code),
@@ -79,6 +84,7 @@ class PunchCubit extends Cubit<PunchState> {
             ? [for (final c in f.errors as List) PunchCheck.fromJson(Map<String, dynamic>.from(c))]
             : null;
         final ctx = state.ctx;
+        final wait = PunchWait.from(f.code, f.errors is List ? (f.errors as List).firstOrNull : null);
         emit(
           PunchState(
             run: state.run,
@@ -88,10 +94,24 @@ class PunchCubit extends Cubit<PunchState> {
             accuracy: state.accuracy,
             message: f.getAllError(),
             code: f.code,
+            wait: wait,
           ),
         );
+        _retryAfter(wait);
       },
     );
+  }
+
+  /// Asks the gate again by itself once clocking out is allowed.
+  void _retryAfter(PunchWait? wait) {
+    if (wait == null) return;
+    _retry = Timer(Duration(minutes: max(1, wait.remainingMinutes)), start);
+  }
+
+  @override
+  Future<void> close() {
+    _retry?.cancel();
+    return super.close();
   }
 
   /// `DEVICE_NOT_BOUND`: send the device request on its own.

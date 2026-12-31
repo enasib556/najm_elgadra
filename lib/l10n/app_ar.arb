@@ -1037,5 +1037,19 @@
   "deviceNotActive": "الجهاز غير مفعّل",
   "deviceWaitApproval": "بعد موافقة الإدارة سجّل الدخول مرة أخرى من نفس الجهاز.",
   "deviceAlreadyAsked": "الطلب مُرسل من قبل وما زال بانتظار موافقة الإدارة.",
-  "gotIt": "حسنًا"
+  "gotIt": "حسنًا",
+  "chk_minimumStay": "مضى وقت كافٍ على حضورك",
+  "punchOutAt": "الانصراف متاح الساعة {time}",
+  "@punchOutAt": { "placeholders": { "time": { "type": "String" } } },
+  "punchOutConfirm": "هل تريد تسجيل الانصراف الآن؟",
+  "punchOutConfirmHint": "الانصراف ينهي يوم عملك. إذا كنت ما زلت تعمل فاضغط رجوع.",
+  "punchOutYes": "نعم، تسجيل الانصراف",
+  "punchOutNo": "رجوع، ما زلت أعمل",
+  "selfieHint": "ضع وجهك داخل الصورة ثم اضغط زر التصوير",
+  "usePhoto": "استخدام الصورة",
+  "cameraClose": "إغلاق",
+  "cameraFlip": "تبديل الكاميرا",
+  "cameraDenied": "اسمح للتطبيق باستخدام الكاميرا لالتقاط الصورة",
+  "cameraFailed": "تعذر تشغيل الكاميرا",
+  "useSystemCamera": "استخدام كاميرا الهاتف"
 }

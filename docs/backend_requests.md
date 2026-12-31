@@ -48,3 +48,11 @@ Needed:
 
 The app now locks a man only when `dupDate` falls inside the chosen range and
 `dupSite` is not the selected site, and greys out `status: "pending"` men.
+
+## `PUNCH_OUT_TOO_SOON` (done, 2026-12-24)
+
+Wired in the app from both `GET me/punch/context` and the 409 of `POST me/punch/out`:
+the button stays off until `allowedAtLabel`, and the gate is asked again by itself after `remainingMinutes`.
+
+To confirm: the app calls `me/punch/context` without `?movement=out` (the server picks the movement).
+`minimumStay` must be checked then too, otherwise the man only learns he is early after taking the photo.

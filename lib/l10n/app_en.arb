@@ -619,5 +619,18 @@
   "deviceNotActive": "Device not activated",
   "deviceWaitApproval": "Once the administration approves it, sign in again from this phone.",
   "deviceAlreadyAsked": "The request was already sent and is still waiting for approval.",
-  "gotIt": "OK"
+  "gotIt": "OK",
+  "chk_minimumStay": "Enough time since clock-in",
+  "punchOutAt": "You can clock out at {time}",
+  "punchOutConfirm": "Clock out now?",
+  "punchOutConfirmHint": "This ends your work day. If you are still working, go back.",
+  "punchOutYes": "Yes, clock out",
+  "punchOutNo": "No, I am still working",
+  "selfieHint": "Put your face in the picture, then tap the button",
+  "usePhoto": "Use photo",
+  "cameraClose": "Close",
+  "cameraFlip": "Switch camera",
+  "cameraDenied": "Allow the app to use the camera to take the photo",
+  "cameraFailed": "The camera could not start",
+  "useSystemCamera": "Use the phone camera"
 }

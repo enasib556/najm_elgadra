@@ -7,6 +7,7 @@ abstract class VariablesCache {
 /// Storage keys — no hard-coded strings elsewhere.
 abstract class StorageKeys {
   static const String token = 'token';
+  static const String profile = 'profile';
   static const String languageCode = 'languageCode';
   static const String themeMode = 'themeMode';
 }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart' show TimeOfDay;
 import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:image_picker/image_picker.dart' show XFile;
 
 import 'package:hr/core/app_features/session_cubit/session_cubit.dart';
 import 'package:hr/core/helpers/formatters.dart';
@@ -14,9 +15,8 @@ class ManualCubit extends Cubit<ManualState> {
   final RequestsRepo _repo;
   final SessionCubit _session;
   final TeamCubit _team;
-  final CameraService _camera;
 
-  ManualCubit(this._repo, this._session, this._team, this._camera)
+  ManualCubit(this._repo, this._session, this._team)
     : super(ManualState(day: DateTime.now(), inTime: TimeOfDay.now(), outTime: TimeOfDay.now()));
 
   static const int total = 4;
@@ -69,11 +69,8 @@ class ManualCubit extends Cubit<ManualState> {
 
   void setNotes(String v) => emit(state.copyWith(notes: v));
 
-  /// Opens the back camera for the proof photo.
-  Future<void> takePhoto() async {
-    final f = await _camera.takePhoto();
-    if (f != null && !isClosed) emit(state.copyWith(photo: f));
-  }
+  /// The proof photo.
+  void setPhoto(XFile f) => emit(state.copyWith(photo: f));
 
   /// Day + time; an out time before the in time falls on the next day.
   DateTime _at(TimeOfDay t, {bool afterIn = false}) {

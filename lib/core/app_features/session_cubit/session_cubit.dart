@@ -24,19 +24,27 @@ class SessionCubit extends Cubit<SessionState> {
   }
 
   /// Reads the stored token and re-loads the person. `false` = go to login.
+  /// Only a 401 ends the session: with no connection or a server error the
+  /// last known person is used, and the screens show their own retry.
   Future<bool> restore() async {
     VariablesCache.token ??= await SecureCache.getData(key: StorageKeys.token);
     if (VariablesCache.token == null) return false;
     final r = await _repo.me();
-    return r.when(
+    return r.when<FutureOr<bool>>(
       success: (user) {
         emit(SessionState(user: user));
         _bind(user);
         return true;
       },
-      failure: (f) {
-        if (f.isUnauthorized) _clearToken();
-        return false;
+      failure: (f) async {
+        if (f.isUnauthorized) {
+          await _clearToken();
+          return false;
+        }
+        final user = await _repo.cachedUser();
+        if (user == null) return false;
+        emit(SessionState(user: user));
+        return true;
       },
     );
   }
@@ -72,5 +80,6 @@ class SessionCubit extends Cubit<SessionState> {
   Future<void> _clearToken() async {
     VariablesCache.token = null;
     await SecureCache.removeData(key: StorageKeys.token);
+    await SecureCache.removeData(key: StorageKeys.profile);
   }
 }

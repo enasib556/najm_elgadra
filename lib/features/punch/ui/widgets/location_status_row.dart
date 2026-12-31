@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import 'package:hr/core/helpers/extension.dart';
+import 'package:hr/core/helpers/formatters.dart';
 import 'package:hr/core/services/location_service.dart';
 import 'package:hr/core/theming/app_color.dart';
 import 'package:hr/core/theming/app_text_style.dart';
@@ -35,12 +36,14 @@ class LocationStatusRow extends StatelessWidget {
     final s = state.status;
     final ctx = state.ctx;
     final site = ctx?.projectName ?? '';
+    final wait = state.wait;
     final range = l.metersShort((ctx?.radius ?? 0).round());
     final (title, sub) = switch (s) {
       PunchStatus.locating => (l.locating, l.locatingHint),
       PunchStatus.checking => (l.locating, l.checkingGate),
       PunchStatus.ready || PunchStatus.submitting || PunchStatus.done => (l.insideSite(site), l.autoPickedSite),
       PunchStatus.outside => (l.outsideSites, state.message ?? l.siteRangeLine(site, range)),
+      PunchStatus.blocked when wait != null => (l.punchOutAt(Fmt.time(wait.allowedAt)), ''),
       PunchStatus.blocked => (l.blockedTitle, state.message ?? ''),
       PunchStatus.error => (l.locationErrorTitle, _failure(context)),
     };
@@ -73,7 +76,7 @@ class LocationStatusRow extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(title, style: AppTextStyle.font14_5W700),
-                Text(sub, maxLines: 3, overflow: TextOverflow.ellipsis, style: AppTextStyle.label),
+                if (sub.isNotEmpty) Text(sub, maxLines: 3, overflow: TextOverflow.ellipsis, style: AppTextStyle.label),
               ],
             ),
           ),

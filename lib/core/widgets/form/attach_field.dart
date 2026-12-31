@@ -5,6 +5,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:image_picker/image_picker.dart';
 
 import 'package:hr/core/helpers/extension.dart';
+import 'package:hr/core/services/camera_service.dart';
 import 'package:hr/core/theming/app_color.dart';
 import 'package:hr/core/widgets/form/attach_box.dart';
 import 'package:hr/core/widgets/form/option_sheet.dart';
@@ -29,12 +30,15 @@ class AttachField extends StatelessWidget {
   Future<void> _pick(BuildContext context) async {
     final l = context.l10n;
     final i = await pickOption(context, title: label, options: [l.fromCamera, l.fromGallery]);
-    if (i == null) return;
-    final picker = ImagePicker();
+    if (i == null || !context.mounted) return;
     final left = max - files.length;
-    final picked = i == 0
-        ? [?await picker.pickImage(source: ImageSource.camera, maxWidth: 1280, imageQuality: 65)]
-        : await picker.pickMultiImage(maxWidth: 1280, imageQuality: 65, limit: left > 1 ? left : null);
+    final List<XFile> picked;
+    if (i == 0) {
+      final photo = await CameraService.takePhoto(context);
+      picked = [?photo];
+    } else {
+      picked = await ImagePicker().pickMultiImage(maxWidth: 1280, imageQuality: 65, limit: left > 1 ? left : null);
+    }
     if (picked.isNotEmpty) onChanged([...files, ...picked].take(max).toList());
   }
 

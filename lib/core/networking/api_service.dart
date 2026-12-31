@@ -3,6 +3,7 @@ import 'package:pretty_dio_logger/pretty_dio_logger.dart';
 import 'package:flutter/foundation.dart';
 
 import 'package:hr/core/constance/cache_variables.dart';
+import 'package:hr/core/error/error.dart';
 import 'package:hr/core/networking/api_logger.dart';
 import 'package:hr/core/networking/end_points.dart';
 
@@ -10,8 +11,8 @@ import 'package:hr/core/networking/end_points.dart';
 class ApiService {
   final Dio dio;
 
-  /// Called once when the server answers 401 (expired / invalid token).
-  static VoidCallback? onUnauthorized;
+  /// Called with the server's reason when it refuses the current token (401).
+  static ValueChanged<String>? onUnauthorized;
 
   ApiService(this.dio) {
     dio.options = BaseOptions(
@@ -30,8 +31,7 @@ class ApiService {
           h.next(o);
         },
         onError: (e, h) {
-          final auth = e.requestOptions.path == EndPoints.login;
-          if (e.response?.statusCode == 401 && !auth) onUnauthorized?.call();
+          if (_sessionEnded(e)) onUnauthorized?.call(RemoteServerFailure.fromDioError(e).getAllError());
           h.next(e);
         },
       ),
@@ -42,6 +42,15 @@ class ApiService {
       dio.interceptors.add(PrettyDioLogger(requestBody: true, compact: true, filter: (o, _) => !auth(o)));
       dio.interceptors.add(ApiLogger(only: auth));
     }
+  }
+
+  /// A 401 about a wrong password, or for a token that was already replaced,
+  /// says nothing about the current session.
+  static bool _sessionEnded(DioException e) {
+    final o = e.requestOptions;
+    if (e.response?.statusCode != 401) return false;
+    if (o.path == EndPoints.login || o.path == EndPoints.changePassword) return false;
+    return VariablesCache.token != null && o.headers['Authorization'] == 'Bearer ${VariablesCache.token}';
   }
 
   dynamic _data(Response r) => r.data is Map ? (r.data as Map)['data'] : r.data;

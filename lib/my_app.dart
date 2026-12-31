@@ -11,6 +11,7 @@ import 'package:hr/core/routing/app_router.dart';
 import 'package:hr/core/routing/routes.dart';
 import 'package:hr/nav/sign_out.dart';
 import 'package:hr/core/theming/app_theme.dart';
+import 'package:hr/core/widgets/feedback/app_toast.dart';
 import 'package:hr/core/widgets/layout/responsive_shell.dart';
 import 'package:hr/l10n/app_localizations.dart';
 
@@ -29,13 +30,15 @@ class MyApp extends StatelessWidget {
     WidgetsBinding.instance.rootElement?.visitChildren(visit);
   });
 
-  /// Expired / invalid token → back to login.
-  static void _onUnauthorized() {
+  /// Expired / invalid token → back to login, saying why.
+  static void _onUnauthorized(String reason) {
     final session = getIt<SessionCubit>();
     if (!session.state.signedIn) return;
     session.signOut(callServer: false);
     resetSessionData();
     navigatorKey.currentState?.pushNamedAndRemoveUntil(Routes.loginScreen, (_) => false);
+    final context = navigatorKey.currentContext;
+    if (context != null) AppToast.show(context, reason);
   }
 
   @override

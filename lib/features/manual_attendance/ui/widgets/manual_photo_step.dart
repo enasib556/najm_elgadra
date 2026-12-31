@@ -5,6 +5,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 
 import 'package:hr/core/helpers/extension.dart';
+import 'package:hr/core/services/camera_service.dart';
 import 'package:hr/core/theming/app_color.dart';
 import 'package:hr/core/theming/app_text_style.dart';
 import 'package:hr/core/utils/assets_manager.dart';
@@ -79,7 +80,11 @@ class ManualPhotoStep extends StatelessWidget {
         Center(
           child: AppPressable(
             scale: .9,
-            onTap: context.read<ManualCubit>().takePhoto,
+            onTap: () async {
+              final cubit = context.read<ManualCubit>();
+              final f = await CameraService.takePhoto(context);
+              if (f != null && !cubit.isClosed) cubit.setPhoto(f);
+            },
             child: Container(
               width: 72.r,
               height: 72.r,

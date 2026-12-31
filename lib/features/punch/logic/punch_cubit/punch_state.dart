@@ -22,6 +22,9 @@ class PunchState {
   final String? code;
   final PunchResult? result;
 
+  /// Set while it is too early to clock out.
+  final PunchWait? wait;
+
   const PunchState({
     this.run = 0,
     this.status = PunchStatus.locating,
@@ -32,6 +35,7 @@ class PunchState {
     this.message,
     this.code,
     this.result,
+    this.wait,
   });
 
   bool get canPunch => status == PunchStatus.ready;

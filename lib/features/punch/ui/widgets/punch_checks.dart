@@ -28,6 +28,7 @@ class PunchChecks extends StatelessWidget {
       'range' => l.chk_range,
       'sequence' => l.chk_sequence,
       'device' => l.chk_device,
+      'minimumStay' => l.chk_minimumStay,
       _ => c.label,
     };
   }

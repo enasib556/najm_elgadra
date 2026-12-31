@@ -31,13 +31,13 @@ class _ProfileAvatarState extends State<ProfileAvatar> {
   Future<void> _change() async {
     final l = context.l10n;
     final i = await pickOption(context, title: l.changePhoto, options: [l.fromCamera, l.fromGallery]);
-    if (i == null) return;
-    final f = await ImagePicker().pickImage(
-      source: i == 0 ? ImageSource.camera : ImageSource.gallery,
-      preferredCameraDevice: CameraDevice.front,
-      maxWidth: 720,
-      imageQuality: 70,
-    );
+    if (i == null || !mounted) return;
+    final XFile? f;
+    if (i == 0) {
+      f = await CameraService.takeSelfie(context);
+    } else {
+      f = await ImagePicker().pickImage(source: ImageSource.gallery, maxWidth: 720, imageQuality: 70);
+    }
     if (f == null || !mounted) return;
     setState(() => _busy = true);
     final r = await getIt<ProfileRepo>().uploadAvatar(await CameraService.dataUrl(f));

@@ -3211,6 +3211,84 @@ abstract class AppLocalizations {
   /// In ar, this message translates to:
   /// **'حسنًا'**
   String get gotIt;
+
+  /// No description provided for @chk_minimumStay.
+  ///
+  /// In ar, this message translates to:
+  /// **'مضى وقت كافٍ على حضورك'**
+  String get chk_minimumStay;
+
+  /// No description provided for @punchOutAt.
+  ///
+  /// In ar, this message translates to:
+  /// **'الانصراف متاح الساعة {time}'**
+  String punchOutAt(String time);
+
+  /// No description provided for @punchOutConfirm.
+  ///
+  /// In ar, this message translates to:
+  /// **'هل تريد تسجيل الانصراف الآن؟'**
+  String get punchOutConfirm;
+
+  /// No description provided for @punchOutConfirmHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'الانصراف ينهي يوم عملك. إذا كنت ما زلت تعمل فاضغط رجوع.'**
+  String get punchOutConfirmHint;
+
+  /// No description provided for @punchOutYes.
+  ///
+  /// In ar, this message translates to:
+  /// **'نعم، تسجيل الانصراف'**
+  String get punchOutYes;
+
+  /// No description provided for @punchOutNo.
+  ///
+  /// In ar, this message translates to:
+  /// **'رجوع، ما زلت أعمل'**
+  String get punchOutNo;
+
+  /// No description provided for @selfieHint.
+  ///
+  /// In ar, this message translates to:
+  /// **'ضع وجهك داخل الصورة ثم اضغط زر التصوير'**
+  String get selfieHint;
+
+  /// No description provided for @usePhoto.
+  ///
+  /// In ar, this message translates to:
+  /// **'استخدام الصورة'**
+  String get usePhoto;
+
+  /// No description provided for @cameraClose.
+  ///
+  /// In ar, this message translates to:
+  /// **'إغلاق'**
+  String get cameraClose;
+
+  /// No description provided for @cameraFlip.
+  ///
+  /// In ar, this message translates to:
+  /// **'تبديل الكاميرا'**
+  String get cameraFlip;
+
+  /// No description provided for @cameraDenied.
+  ///
+  /// In ar, this message translates to:
+  /// **'اسمح للتطبيق باستخدام الكاميرا لالتقاط الصورة'**
+  String get cameraDenied;
+
+  /// No description provided for @cameraFailed.
+  ///
+  /// In ar, this message translates to:
+  /// **'تعذر تشغيل الكاميرا'**
+  String get cameraFailed;
+
+  /// No description provided for @useSystemCamera.
+  ///
+  /// In ar, this message translates to:
+  /// **'استخدام كاميرا الهاتف'**
+  String get useSystemCamera;
 }
 
 class _AppLocalizationsDelegate

@@ -1718,4 +1718,46 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get gotIt => 'حسنًا';
+
+  @override
+  String get chk_minimumStay => 'مضى وقت كافٍ على حضورك';
+
+  @override
+  String punchOutAt(String time) {
+    return 'الانصراف متاح الساعة $time';
+  }
+
+  @override
+  String get punchOutConfirm => 'هل تريد تسجيل الانصراف الآن؟';
+
+  @override
+  String get punchOutConfirmHint =>
+      'الانصراف ينهي يوم عملك. إذا كنت ما زلت تعمل فاضغط رجوع.';
+
+  @override
+  String get punchOutYes => 'نعم، تسجيل الانصراف';
+
+  @override
+  String get punchOutNo => 'رجوع، ما زلت أعمل';
+
+  @override
+  String get selfieHint => 'ضع وجهك داخل الصورة ثم اضغط زر التصوير';
+
+  @override
+  String get usePhoto => 'استخدام الصورة';
+
+  @override
+  String get cameraClose => 'إغلاق';
+
+  @override
+  String get cameraFlip => 'تبديل الكاميرا';
+
+  @override
+  String get cameraDenied => 'اسمح للتطبيق باستخدام الكاميرا لالتقاط الصورة';
+
+  @override
+  String get cameraFailed => 'تعذر تشغيل الكاميرا';
+
+  @override
+  String get useSystemCamera => 'استخدام كاميرا الهاتف';
 }

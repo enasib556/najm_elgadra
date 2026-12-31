@@ -1,3 +1,4 @@
+import 'package:hr/core/helpers/formatters.dart';
 import 'package:hr/core/networking/api_guard.dart';
 
 /// One gate check from `me/punch/context` (`active`, `range`, `device` …).
@@ -13,6 +14,25 @@ class PunchCheck {
       PunchCheck((j['key'] ?? '').toString(), j['passed'] == true, (j['label'] ?? '').toString(), j['code'] as String?);
 }
 
+/// `PUNCH_OUT_TOO_SOON`: only early, the same punch works later. Sent in
+/// `blockedBy` by the gate and in `errors[0]` by the 409.
+class PunchWait {
+  static const code = 'PUNCH_OUT_TOO_SOON';
+
+  /// On the phone's own clock, like every other time in the app. The
+  /// server's `allowedAtLabel` is Riyadh time: an hour off in Cairo.
+  final DateTime? allowedAt;
+  final int remainingMinutes;
+
+  const PunchWait(this.allowedAt, this.remainingMinutes);
+
+  static PunchWait? from(String? code, Object? json) {
+    if (code != PunchWait.code) return null;
+    final j = obj(json);
+    return PunchWait(Fmt.parse(j['allowedAt']), (j['remainingMinutes'] as num?)?.toInt() ?? 1);
+  }
+}
+
 /// `GET me/punch/context?lat&lng` — asked before showing the button.
 class PunchContext {
   /// `in` or `out`.
@@ -20,6 +40,7 @@ class PunchContext {
   final bool allowed;
   final String? blockedCode;
   final String? blockedMessage;
+  final PunchWait? wait;
   final List<PunchCheck> checks;
   final String? projectId;
   final String? projectName;
@@ -33,6 +54,7 @@ class PunchContext {
     required this.allowed,
     this.blockedCode,
     this.blockedMessage,
+    this.wait,
     this.checks = const [],
     this.projectId,
     this.projectName,
@@ -51,6 +73,7 @@ class PunchContext {
       allowed: j['allowed'] == true,
       blockedCode: b['code'] as String?,
       blockedMessage: b['message'] as String?,
+      wait: PunchWait.from(b['code'] as String?, b),
       checks: objs(j['checks']).map(PunchCheck.fromJson).toList(),
       projectId: (p['id'] ?? p['_id'])?.toString(),
       projectName: p['name'] as String?,

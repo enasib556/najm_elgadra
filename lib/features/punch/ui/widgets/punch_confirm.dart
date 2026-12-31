@@ -12,13 +12,18 @@ import 'package:hr/core/widgets/success/success_data.dart';
 import 'package:hr/features/home/logic/home_cubit/home_cubit.dart';
 import 'package:hr/features/punch/logic/punch_cubit/punch_cubit.dart';
 import 'package:hr/features/punch/logic/punch_cubit/punch_state.dart';
+import 'package:hr/features/punch/ui/widgets/punch_out_sheet.dart';
 import 'package:hr/nav/go_to_tab.dart';
 import 'package:hr/nav/nav_tab.dart';
 
-/// Opens the front camera, then sends the punch with the selfie.
+/// Clock-out is confirmed first. Opens the front camera, then sends the punch with the selfie.
 Future<void> submitPunch(BuildContext context) async {
   final cubit = context.read<PunchCubit>();
-  final shot = await getIt<CameraService>().takeSelfie();
+  if (cubit.state.isOut) {
+    final sure = await confirmPunchOut(context, getIt<HomeCubit>().state.home?.punch.checkInAt);
+    if (!sure || !context.mounted) return;
+  }
+  final shot = await CameraService.takeSelfie(context);
   if (shot == null) {
     if (context.mounted) AppToast.show(context, context.l10n.selfieNeeded);
     return;

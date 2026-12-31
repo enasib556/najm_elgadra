@@ -1725,4 +1725,47 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get gotIt => 'OK';
+
+  @override
+  String get chk_minimumStay => 'Enough time since clock-in';
+
+  @override
+  String punchOutAt(String time) {
+    return 'You can clock out at $time';
+  }
+
+  @override
+  String get punchOutConfirm => 'Clock out now?';
+
+  @override
+  String get punchOutConfirmHint =>
+      'This ends your work day. If you are still working, go back.';
+
+  @override
+  String get punchOutYes => 'Yes, clock out';
+
+  @override
+  String get punchOutNo => 'No, I am still working';
+
+  @override
+  String get selfieHint => 'Put your face in the picture, then tap the button';
+
+  @override
+  String get usePhoto => 'Use photo';
+
+  @override
+  String get cameraClose => 'Close';
+
+  @override
+  String get cameraFlip => 'Switch camera';
+
+  @override
+  String get cameraDenied =>
+      'Allow the app to use the camera to take the photo';
+
+  @override
+  String get cameraFailed => 'The camera could not start';
+
+  @override
+  String get useSystemCamera => 'Use the phone camera';
 }
